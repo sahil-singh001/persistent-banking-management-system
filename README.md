@@ -101,15 +101,6 @@ bank.exe
 
 ---
 
-## 📌 Resume Highlights
-
-- Designed a persistent banking system using abstract classes, inheritance, and runtime polymorphism.
-- Implemented secure authentication, transaction tracking, and file-based serialization.
-- Utilized STL containers and smart pointers to ensure memory-safe operations.
-- Integrated exception handling for robust validation and error management.
-
----
-
 ## 👨‍💻 Author
 
 **Sahil kumar Singh**
