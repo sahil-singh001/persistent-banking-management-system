@@ -1,0 +1,19 @@
+# Executables generated after compilation
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# VS Code settings
+.vscode/
+
+# Log and temp files
+*.log
+*.tmp
+
+# Build folders (if used later)
+build/
+CMakeFiles/
+CMakeCache.txt
